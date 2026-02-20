@@ -1,0 +1,317 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VK Furnishing | Official Wholesale Catalogue</title>
+    <style>
+        :root {
+            --primary: #1a1a1a;
+            --accent: #b89356;
+            --whatsapp: #25D366;
+            --bg: #ffffff;
+            --text: #333;
+            --light-gray: #f9f9f9;
+        }
+
+        body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; background: var(--bg); margin: 0; color: var(--text); scroll-behavior: smooth; }
+        
+        /* 1. HERO SECTION */
+        .hero { padding: 80px 20px; text-align: center; background: var(--light-gray); border-bottom: 1px solid #eee; }
+        .logo-placeholder { 
+            width: 100px; height: 100px; border: 2px solid var(--accent); border-radius: 50%;
+            display: flex; align-items: center; justify-content: center; margin: 0 auto 20px;
+            font-weight: bold; font-size: 1.2rem; color: var(--accent);
+        }
+        .hero h1 { font-size: 2.8rem; letter-spacing: 5px; margin: 10px 0; color: var(--primary); }
+        .hero p { max-width: 800px; margin: 0 auto; line-height: 1.8; color: #666; font-size: 1.1rem; }
+
+        /* 2. BRAND LOGOS */
+        .brands-box { padding: 40px 20px; text-align: center; }
+        .brands-title { font-size: 0.8rem; text-transform: uppercase; letter-spacing: 3px; color: #999; margin-bottom: 25px; }
+        .brands-flex { display: flex; justify-content: center; flex-wrap: wrap; gap: 20px; }
+        .brand-circle { 
+            width: 110px; height: 110px; border-radius: 50%; border: 1px solid #ddd; 
+            display: flex; align-items: center; justify-content: center; background: #fff;
+        }
+
+        /* 3. STICKY TERMS */
+        .sticky-terms { 
+            background: #000; color: #fff; padding: 15px; text-align: center; 
+            position: sticky; top: 0; z-index: 1000; font-weight: bold; letter-spacing: 1px;
+        }
+
+        /* 4. PRODUCT LAYOUT */
+        .container { max-width: 900px; margin: 40px auto; padding: 0 20px; }
+        
+        .category-header { 
+            text-transform: uppercase; letter-spacing: 3px; border-bottom: 3px solid var(--accent); 
+            display: inline-block; margin: 80px 0 40px; font-size: 2rem; color: var(--primary);
+        }
+
+        .product-card { background: #fff; margin-bottom: 100px; padding-bottom: 40px; border-bottom: 1px solid #eee; }
+        .product-info { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 5px; }
+        .product-name { font-size: 1.8rem; font-weight: 600; color: #000; margin: 0; }
+        .price-tag { color: var(--accent); font-size: 1.6rem; font-weight: bold; }
+        
+        .product-details { color: #555; line-height: 1.6; margin-bottom: 20px; font-size: 1.05rem; }
+        .detail-badge { background: #f0f0f0; padding: 2px 8px; border-radius: 4px; font-size: 0.9rem; margin-right: 5px; font-weight: bold; }
+
+        /* LARGE IMAGES */
+        .image-layout { display: flex; flex-direction: column; gap: 15px; }
+        .main-img { width: 100%; aspect-ratio: 16/9; background: #f4f4f4; border-radius: 8px; border: 1px solid #eee; display: flex; align-items: center; justify-content: center; color: #ccc; }
+        .detail-row { display: grid; grid-template-columns: 1fr 1fr; gap: 15px; }
+        .detail-img { aspect-ratio: 1/1; background: #f4f4f4; border-radius: 8px; border: 1px solid #eee; display: flex; align-items: center; justify-content: center; color: #ccc; }
+
+        .btn-whatsapp {
+            display: block; background: var(--whatsapp); color: white; text-align: center;
+            padding: 20px; margin-top: 25px; border-radius: 8px; text-decoration: none;
+            font-weight: bold; font-size: 1.2rem; transition: 0.3s;
+        }
+        .btn-whatsapp:hover { opacity: 0.9; transform: translateY(-2px); }
+
+        footer { background: #1a1a1a; color: #888; padding: 60px 20px; text-align: center; margin-top: 100px; }
+        .disclaimer-box { border: 1px solid #333; padding: 25px; max-width: 700px; margin: 0 auto; line-height: 1.6; border-radius: 10px; }
+
+        @media (max-width: 600px) {
+            .product-info { flex-direction: column; }
+            .price-tag { margin-top: 10px; }
+            .hero h1 { font-size: 2rem; }
+        }
+    </style>
+</head>
+<body>
+
+<section class="hero">
+    <div class="logo-placeholder">VK</div>
+    <h1>VK FURNISHING</h1>
+    <p>VK Furnishing is a trusted wholesale supplier of premium home textiles, serving shopkeepers and retailers across India. We focus on consistent quality, ready stock, and reliable service to help our retail partners grow profitably.</p>
+</section>
+
+<section class="brands-box">
+    <div class="brands-title">Authorised Distributors & Partner Brands</div>
+    <div class="brands-flex">
+        <div class="brand-circle">TRIDENT</div>
+        <div class="brand-circle">SIGNATURE</div>
+        <div class="brand-circle">VOLLA</div>
+        <div class="brand-circle">BOUTIQUE</div>
+        <div class="brand-circle">LAYERS</div>
+        <div class="brand-circle">OTHERS</div>
+    </div>
+</section>
+
+<div class="sticky-terms">
+    MOQ: 10 PCS PER ITEM (MIX DESIGN) | MIN. BILLING: ₹10,000
+</div>
+
+<div class="container">
+
+    <h2 class="category-header">Bedsheet Collections</h2>
+
+    <div class="product-card">
+        <div class="product-info"><h3 class="product-name">Pearl Moti Collection</h3><span class="price-tag">₹ [Price]</span></div>
+        <p class="product-details"><span class="detail-badge">Pure Cotton</span> Size: 93x100 Inches | Premium elegant textures.</p>
+        <div class="image-layout">
+            <div class="main-img">MAIN PRODUCT VIEW</div>
+            <div class="detail-row"><div class="detail-img">ZOOM VIEW</div><div class="detail-img">PACKING VIEW</div></div>
+        </div>
+        <a href="https://wa.me/917532002298?text=Enquiry:%20Pearl%20Moti%20Bedsheet" class="btn-whatsapp">Enquire on WhatsApp</a>
+    </div>
+
+    <div class="product-card">
+        <div class="product-info"><h3 class="product-name">Gulmohar Collection</h3><span class="price-tag">₹ [Price]</span></div>
+        <p class="product-details"><span class="detail-badge">100% Cotton</span> Size: 90x100 Inches | Best-selling traditional prints.</p>
+        <div class="image-layout">
+            <div class="main-img">MAIN VIEW</div>
+            <div class="detail-row"><div class="detail-img">Detail 1</div><div class="detail-img">Detail 2</div></div>
+        </div>
+        <a href="https://wa.me/917532002298?text=Enquiry:%20Gulmohar%20Bedsheet" class="btn-whatsapp">Enquire on WhatsApp</a>
+    </div>
+
+    <div class="product-card">
+        <div class="product-info"><h3 class="product-name">11 D Adventure Collection</h3><span class="price-tag">₹ [Price]</span></div>
+        <p class="product-details"><span class="detail-badge">Heavy GSM Cotton</span> Size: 90x100 & 108x108 | Premium Bag Packing.</p>
+        <div class="image-layout">
+            <div class="main-img">MAIN VIEW</div>
+            <div class="detail-row"><div class="detail-img">Detail 1</div><div class="detail-img">Bag Detail</div></div>
+        </div>
+        <a href="https://wa.me/917532002298?text=Enquiry:%2011D%20Adventure%20Bedsheet" class="btn-whatsapp">Enquire on WhatsApp</a>
+    </div>
+
+    <div class="product-card">
+        <div class="product-info"><h3 class="product-name">Ajrak Collection</h3><span class="price-tag">₹ [Price]</span></div>
+        <p class="product-details"><span class="detail-badge">Pure Cotton</span> Size: 100x108 Inches | Authentic Ajrak patterns.</p>
+        <div class="image-layout">
+            <div class="main-img">MAIN VIEW</div>
+            <div class="detail-row"><div class="detail-img">Detail 1</div><div class="detail-img">Detail 2</div></div>
+        </div>
+        <a href="https://wa.me/917532002298?text=Enquiry:%20Ajrak%20Bedsheet" class="btn-whatsapp">Enquire on WhatsApp</a>
+    </div>
+
+    <div class="product-card">
+        <div class="product-info"><h3 class="product-name">Aroma Quilted Collection</h3><span class="price-tag">₹ 315</span></div>
+        <p class="product-details"><span class="detail-badge">Glace Cotton</span> Heavy GSM | Quilted Pillowcovers | Premium Packaging.</p>
+        <div class="image-layout">
+            <div class="main-img">MAIN VIEW</div>
+            <div class="detail-row"><div class="detail-img">Quilted Detail</div><div class="detail-img">Packaging</div></div>
+        </div>
+        <a href="https://wa.me/917532002298?text=Enquiry:%20Aroma%20Quilted" class="btn-whatsapp">Enquire on WhatsApp</a>
+    </div>
+
+    <div class="product-card">
+        <div class="product-info"><h3 class="product-name">Signature Aura Collection</h3><span class="price-tag">₹ 441</span></div>
+        <p class="product-details"><span class="detail-badge">Glace Cotton</span> Size: 90x100 | Bookfold packing for retail display.</p>
+        <div class="image-layout">
+            <div class="main-img">MAIN VIEW</div>
+            <div class="detail-row"><div class="detail-img">Detail 1</div><div class="detail-img">Bookfold View</div></div>
+        </div>
+        <a href="https://wa.me/917532002298?text=Enquiry:%20Signature%20Aura" class="btn-whatsapp">Enquire on WhatsApp</a>
+    </div>
+
+    <div class="product-card">
+        <div class="product-info"><h3 class="product-name">Signature Diva Collection</h3><span class="price-tag">₹ 491</span></div>
+        <p class="product-details"><span class="detail-badge">Glace Cotton</span> Size: 90x100 | Premium Bookfold packing.</p>
+        <div class="image-layout">
+            <div class="main-img">MAIN VIEW</div>
+            <div class="detail-row"><div class="detail-img">Detail 1</div><div class="detail-img">Detail 2</div></div>
+        </div>
+        <a href="https://wa.me/917532002298?text=Enquiry:%20Signature%20Diva" class="btn-whatsapp">Enquire on WhatsApp</a>
+    </div>
+
+    <h2 class="category-header">Comforter Set Category</h2>
+
+    <div class="product-card">
+        <div class="product-info"><h3 class="product-name">Volla Vantara 4pcs Set</h3><span class="price-tag">₹ 845</span></div>
+        <p class="product-details"><span class="detail-badge">Reversible</span> 90x100 Bedsheet | Quilted Comforter | 14 Pc Box Packing.</p>
+        <div class="image-layout">
+            <div class="main-img">MAIN SET VIEW</div>
+            <div class="detail-row"><div class="detail-img">Pattern View</div><div class="detail-img">Box Detail</div></div>
+        </div>
+        <a href="https://wa.me/917532002298?text=Enquiry:%20Vantara%20Set" class="btn-whatsapp">Enquire on WhatsApp</a>
+    </div>
+
+    <div class="product-card">
+        <div class="product-info"><h3 class="product-name">Volla Flamingo 4pcs Set</h3><span class="price-tag">₹ 895</span></div>
+        <p class="product-details"><span class="detail-badge">Premium Glace</span> 90x100 Bedsheet | Reversible Comforter | Large Premium Packing.</p>
+        <div class="image-layout">
+            <div class="main-img">MAIN VIEW</div>
+            <div class="detail-row"><div class="detail-img">Detail 1</div><div class="detail-img">Detail 2</div></div>
+        </div>
+        <a href="https://wa.me/917532002298?text=Enquiry:%20Flamingo%20Set" class="btn-whatsapp">Enquire on WhatsApp</a>
+    </div>
+
+    <div class="product-card">
+        <div class="product-info"><h3 class="product-name">Imperial 4pcs Collection</h3><span class="price-tag">₹ 615</span></div>
+        <p class="product-details"><span class="detail-badge">Glace Cotton</span> Size: 90x100 | Elegant patterns for everyday luxury.</p>
+        <div class="image-layout">
+            <div class="main-img">MAIN VIEW</div>
+            <div class="detail-row"><div class="detail-img">Detail 1</div><div class="detail-img">Detail 2</div></div>
+        </div>
+        <a href="https://wa.me/917532002298?text=Enquiry:%20Imperial%20Set" class="btn-whatsapp">Enquire on WhatsApp</a>
+    </div>
+
+    <div class="product-card">
+        <div class="product-info"><h3 class="product-name">Signature Beau 4pcs Set</h3><span class="price-tag">₹ 1275</span></div>
+        <p class="product-details"><span class="detail-badge">Premium Box</span> Glace Cotton | High-end gift set for retailers.</p>
+        <div class="image-layout">
+            <div class="main-img">MAIN VIEW</div>
+            <div class="detail-row"><div class="detail-img">Detail 1</div><div class="detail-img">Box View</div></div>
+        </div>
+        <a href="https://wa.me/917532002298?text=Enquiry:%20Signature%20Beau" class="btn-whatsapp">Enquire on WhatsApp</a>
+    </div>
+
+    <h2 class="category-header">Individual Comforters</h2>
+
+    <div class="product-card">
+        <div class="product-info"><h3 class="product-name">Volla Slique Collection</h3><span class="price-tag">₹ 495</span></div>
+        <p class="product-details"><span class="detail-badge">Reversible</span> Heavy Glace Cotton | Fast Seller | High MRP Margin.</p>
+        <div class="image-layout">
+            <div class="main-img">MAIN VIEW</div>
+            <div class="detail-row"><div class="detail-img">Pattern 1</div><div class="detail-img">Pattern 2</div></div>
+        </div>
+        <a href="https://wa.me/917532002298?text=Enquiry:%20Slique%20Comforter" class="btn-whatsapp">Enquire on WhatsApp</a>
+    </div>
+
+    <div class="product-card">
+        <div class="product-info"><h3 class="product-name">Volla Cloud 9</h3><span class="price-tag">₹ 630</span></div>
+        <p class="product-details"><span class="detail-badge">Branded</span> 1900-2000 Grams | Premium Fabric | Luxury Feel.</p>
+        <div class="image-layout">
+            <div class="main-img">MAIN VIEW</div>
+            <div class="detail-row"><div class="detail-img">Detail 1</div><div class="detail-img">Detail 2</div></div>
+        </div>
+        <a href="https://wa.me/917532002298?text=Enquiry:%20Cloud9" class="btn-whatsapp">Enquire on WhatsApp</a>
+    </div>
+
+    <div class="product-card">
+        <div class="product-info"><h3 class="product-name">Signature Vibrant</h3><span class="price-tag">₹ [Price]</span></div>
+        <p class="product-details"><span class="detail-badge">Glace Cotton</span> Bold colors and superior thread count.</p>
+        <div class="image-layout">
+            <div class="main-img">MAIN VIEW</div>
+            <div class="detail-row"><div class="detail-img">Detail 1</div><div class="detail-img">Detail 2</div></div>
+        </div>
+        <a href="https://wa.me/917532002298?text=Enquiry:%20Signature%20Vibrant" class="btn-whatsapp">Enquire on WhatsApp</a>
+    </div>
+
+    <h2 class="category-header">Towel Collections</h2>
+
+    <div class="product-card">
+        <div class="product-info"><h3 class="product-name">Ultra Soft Towel</h3><span class="price-tag">₹ 475</span></div>
+        <p class="product-details"><span class="detail-badge">Cotton</span> Size: 75x150 Cm | High absorbency.</p>
+        <div class="image-layout">
+            <div class="main-img">FULL TOWEL VIEW</div>
+            <div class="detail-row"><div class="detail-img">Fabric Zoom</div><div class="detail-img">Label View</div></div>
+        </div>
+        <a href="https://wa.me/917532002298?text=Enquiry:%20UltraSoft%20Towel" class="btn-whatsapp">Enquire on WhatsApp</a>
+    </div>
+
+    <div class="product-card">
+        <div class="product-info"><h3 class="product-name">Sport Collection</h3><span class="price-tag">₹ [Price]</span></div>
+        <p class="product-details"><span class="detail-badge">Cotton</span> Size: 75x150 Cm | Lightweight and quick dry.</p>
+        <div class="image-layout">
+            <div class="main-img">VIEW</div>
+            <div class="detail-row"><div class="detail-img">Detail 1</div><div class="detail-img">Detail 2</div></div>
+        </div>
+        <a href="https://wa.me/917532002298?text=Enquiry:%20Sport%20Towel" class="btn-whatsapp">Enquire on WhatsApp</a>
+    </div>
+
+    <div class="product-card">
+        <div class="product-info"><h3 class="product-name">Signature Onyx</h3><span class="price-tag">₹ 235</span></div>
+        <p class="product-details"><span class="detail-badge">Cotton</span> Size: 70x140 Cm | Deep colors, premium feel.</p>
+        <div class="image-layout">
+            <div class="main-img">VIEW</div>
+            <div class="detail-row"><div class="detail-img">Detail 1</div><div class="detail-img">Detail 2</div></div>
+        </div>
+        <a href="https://wa.me/917532002298?text=Enquiry:%20Onyx%20Towel" class="btn-whatsapp">Enquire on WhatsApp</a>
+    </div>
+
+    <div class="product-card">
+        <div class="product-info"><h3 class="product-name">Trident Bliss Collection</h3><span class="price-tag">₹ [Price]</span></div>
+        <p class="product-details"><span class="detail-badge">Cotton</span> Size: 75x150 Cm | Branded excellence from Trident.</p>
+        <div class="image-layout">
+            <div class="main-img">VIEW</div>
+            <div class="detail-row"><div class="detail-img">Detail 1</div><div class="detail-img">Detail 2</div></div>
+        </div>
+        <a href="https://wa.me/917532002298?text=Enquiry:%20Trident%20Bliss" class="btn-whatsapp">Enquire on WhatsApp</a>
+    </div>
+
+    <div class="product-card">
+        <div class="product-info"><h3 class="product-name">Layers Basicx Towel</h3><span class="price-tag">₹ [Price]</span></div>
+        <p class="product-details"><span class="detail-badge">Cotton</span> Size: 75x150 Cm | Everyday durable quality.</p>
+        <div class="image-layout">
+            <div class="main-img">VIEW</div>
+            <div class="detail-row"><div class="detail-img">Detail 1</div><div class="detail-img">Detail 2</div></div>
+        </div>
+        <a href="https://wa.me/917532002298?text=Enquiry:%20Basicx%20Towel" class="btn-whatsapp">Enquire on WhatsApp</a>
+    </div>
+
+</div>
+
+<footer>
+    <div class="disclaimer-box">
+        <p><strong>Note:</strong> Prices are tentative and might change without prior notice. Availability of products depends on current stock levels. The management's decision regarding pricing and order fulfillment is final.</p>
+    </div>
+    <p style="margin-top: 30px;">&copy; 2026 VK Furnishing. All Rights Reserved.</p>
+</footer>
+
+</body>
+</html>
